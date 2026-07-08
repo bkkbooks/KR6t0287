@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0287/v1
+canonical_location: https://kanripo.org/bkk/KR6t0287/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0287_001.yaml, hash: 'sha256:d7d5e5e57be57e3fc8fdc933a9660af80187ec57091cb24073724efaf76bd238'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0287_001.markers.yaml, hash: 'sha256:bd12b3f37e99b1a12065a743596e8b44077d14231803a2d7237fea676e061155'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 3794
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0287_T_001-0002b11.h.1
+    span:
+    - body
+    - 0
+    - 3794
+  label: 永平初祖學道用心集
+  type: section
+  level: 2
+metadata:
+  title: 學道用心集
+  identifiers:
+    krp: KR6t0287
+    canon: T
+    vol: '82'
+    'no': '2581'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0287.xml
+  edition:
+    short: bkk
+hash: sha256:a83db5541d86205b3c9dada77378ed3500e2cda0b0c5d8f26759045a4f84c004
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
